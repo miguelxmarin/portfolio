@@ -3,24 +3,6 @@
 // STATICS and CAROUSEL are image lists (4:5, 1080x1350 originals resized to 864x1080).
 window.PORTFOLIO = [
   {
-    "file": "videos/ugc/ai-platform-ugc-ad.mp4",
-    "poster": "posters/ugc/ai-platform-ugc-ad.jpg",
-    "title": "AI platform",
-    "category": "AI UGC",
-    "length": "15 s",
-    "note": "A creator explains why she switched tools. SaaS, told like a friend's tip.",
-    "tools": "AI-generated creator, voice and lip sync"
-  },
-  {
-    "file": "videos/ugc/saas-2-ugc-ad.mp4",
-    "poster": "posters/ugc/saas-2-ugc-ad.jpg",
-    "title": "SaaS, second angle",
-    "category": "AI UGC",
-    "length": "15 s",
-    "note": "A different creator and angle on a SaaS brief: a variant to test against the first.",
-    "tools": "AI-generated creator, voice and lip sync"
-  },
-  {
     "file": "videos/ugc/app-ugc-ad.mp4",
     "poster": "posters/ugc/app-ugc-ad.jpg",
     "title": "App",
@@ -36,15 +18,6 @@ window.PORTFOLIO = [
     "category": "AI UGC",
     "length": "10 s",
     "note": "Warm, sunlit, unscripted-feeling story for a dating app.",
-    "tools": "AI-generated creator, voice and lip sync"
-  },
-  {
-    "file": "videos/ugc/influencer-marketing-ugc-ad.mp4",
-    "poster": "posters/ugc/influencer-marketing-ugc-ad.jpg",
-    "title": "Influencer marketing",
-    "category": "AI UGC",
-    "length": "10 s",
-    "note": "A creator pitching to other creators, in their own language.",
     "tools": "AI-generated creator, voice and lip sync"
   },
   {
