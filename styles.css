@@ -199,3 +199,31 @@ main > section { max-width: var(--max); margin: 0 auto; padding: clamp(70px, 11v
 .carousel-nav button:hover { border-color: var(--gold); }
 #player-img { max-height: 88vh; max-width: 92vw; border-radius: 6px; border: 1px solid var(--border-mid); }
 [hidden] { display: none !important; }
+
+/* hero facts */
+.hero-facts { list-style: none; display: flex; flex-wrap: wrap; gap: 10px 28px; margin-top: 26px; font-size: 13px; letter-spacing: .06em; color: var(--text-muted); }
+.hero-facts li::before { content: ""; display: inline-block; width: 5px; height: 5px; border-radius: 50%; background: var(--teal-bright); margin-right: 10px; vertical-align: middle; }
+
+/* case studies */
+.cases .case + .case { margin-top: 90px; padding-top: 90px; border-top: 1px solid var(--border); }
+.case { display: grid; grid-template-columns: minmax(240px, 340px) 1fr; gap: clamp(30px, 6vw, 80px); align-items: start; }
+.case-media .phone video { cursor: auto; }
+.case-num { font: 300 italic 34px var(--serif); color: var(--gold-dim); }
+.case-body h3 { font-size: clamp(30px, 3.6vw, 42px); margin: 6px 0 8px; }
+.case-meta { font: 500 11px var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--teal-bright); margin-bottom: 26px; line-height: 1.8; }
+.case dl { display: grid; grid-template-columns: 150px 1fr; gap: 18px 26px; border-top: 1px solid var(--border); padding-top: 24px; }
+.case dt { font: 500 10px/2.2 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--gold-dim); }
+.case dd { color: var(--text-mid); font-size: 15.5px; }
+.case-results .stats { margin-bottom: 30px; grid-template-columns: repeat(3, 1fr); }
+.case-results .stats b { font-size: clamp(28px, 3.2vw, 40px); }
+.phone.embed { background: #fff; }
+.phone.embed iframe { width: 100%; height: 100%; border: 0; display: block; }
+.source { margin-top: 24px; font-size: 13px; color: var(--text-muted); }
+.source a { color: var(--teal-bright); text-underline-offset: 3px; margin-left: 6px; }
+.work .feature { margin: 70px 0 0; }
+@media (max-width: 800px) {
+  .case { grid-template-columns: 1fr; }
+  .case-media { max-width: 320px; }
+  .case dl { grid-template-columns: 1fr; gap: 4px; }
+  .case dd { margin-bottom: 14px; }
+}

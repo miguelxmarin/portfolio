@@ -12,21 +12,12 @@ window.PORTFOLIO = [
     "tools": "AI-generated creator, voice and lip sync"
   },
   {
-    "file": "videos/ugc/saas-ugc-ad.mp4",
-    "poster": "posters/ugc/saas-ugc-ad.jpg",
-    "title": "SaaS",
-    "category": "AI UGC",
-    "length": "15 s",
-    "note": "Fast talking-head hook with kinetic captions, built for cold traffic.",
-    "tools": "AI-generated creator, voice and lip sync"
-  },
-  {
     "file": "videos/ugc/saas-2-ugc-ad.mp4",
     "poster": "posters/ugc/saas-2-ugc-ad.jpg",
-    "title": "SaaS, take two",
+    "title": "SaaS, second angle",
     "category": "AI UGC",
     "length": "15 s",
-    "note": "Same brief, a different creator and angle: a variant to test.",
+    "note": "A different creator and angle on a SaaS brief: a variant to test against the first.",
     "tools": "AI-generated creator, voice and lip sync"
   },
   {
@@ -81,15 +72,6 @@ window.PORTFOLIO = [
     "category": "AI UGC",
     "length": "10 s",
     "note": "Selfie-cam on the slope, mountains behind. Travel UGC.",
-    "tools": "AI-generated creator, voice and lip sync"
-  },
-  {
-    "file": "videos/ugc/home-goods-ugc-ad.mp4",
-    "poster": "posters/ugc/home-goods-ugc-ad.jpg",
-    "title": "Home goods",
-    "category": "AI UGC",
-    "length": "10 s",
-    "note": "At home, on the sofa, no set. A product shown in ordinary life.",
     "tools": "AI-generated creator, voice and lip sync"
   },
   {
@@ -165,15 +147,6 @@ window.PORTFOLIO = [
     "tools": "AI-generated creator, voice and lip sync"
   },
   {
-    "file": "videos/ugc/supplemnt-4-ugc-ad.mp4",
-    "poster": "posters/ugc/supplemnt-4-ugc-ad.jpg",
-    "title": "Supplement, in store",
-    "category": "AI UGC",
-    "length": "10 s",
-    "note": "Walking a store aisle, product in hand. Retail realism.",
-    "tools": "AI-generated creator, voice and lip sync"
-  },
-  {
     "file": "videos/human/flashlight-lipgloss.mp4",
     "poster": "posters/human/flashlight-lipgloss.jpg",
     "title": "Light-up lipgloss",
@@ -199,15 +172,6 @@ window.PORTFOLIO = [
     "length": "12 s",
     "note": "A POV hook and an offer for a fashion store's sale.",
     "tools": "Edited from creator footage"
-  },
-  {
-    "file": "videos/tabs-camcorder.mp4",
-    "poster": "posters/tabs-camcorder.jpg",
-    "title": "Y2K camcorder",
-    "category": "Spec ad",
-    "length": "15 s",
-    "note": "A night out shot like a 2003 camcorder tape. Every frame generated, cut to the beat.",
-    "tools": "Google Flow · Omni · ffmpeg"
   },
   {
     "file": "videos/drama-sleep.mp4",
