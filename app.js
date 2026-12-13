@@ -60,10 +60,49 @@
   }, { threshold: 0.35 });
   grid.querySelectorAll(".item").forEach((it) => io.observe(it));
 
+  // static ads (click to enlarge)
+  const sg = document.getElementById("static-grid");
+  (window.STATICS || []).forEach((src) => {
+    const img = document.createElement("img");
+    img.src = src; img.loading = "lazy"; img.alt = "Static ad"; img.tabIndex = 0;
+    img.addEventListener("click", () => openImage(src));
+    sg.appendChild(img);
+  });
+  if (!sg.children.length) document.getElementById("statics").hidden = true;
+
+  // carousel
+  const C = window.CAROUSEL;
+  const track = document.getElementById("carousel-track");
+  if (C && C.slides.length) {
+    document.getElementById("carousel-title").textContent = C.title;
+    document.getElementById("carousel-note").textContent = C.note;
+    C.slides.forEach((s, i) => {
+      const img = document.createElement("img");
+      img.src = s; img.loading = "lazy"; img.alt = `Slide ${i + 1}`;
+      track.appendChild(img);
+    });
+    const count = document.getElementById("carousel-count");
+    const step = () => track.firstElementChild.getBoundingClientRect().width + 16;
+    const update = () => { count.textContent = `${Math.round(track.scrollLeft / step()) + 1} / ${C.slides.length}`; };
+    track.addEventListener("scroll", () => requestAnimationFrame(update));
+    document.querySelector(".carousel .prev").addEventListener("click", () => track.scrollBy({ left: -step(), behavior: "smooth" }));
+    document.querySelector(".carousel .next").addEventListener("click", () => track.scrollBy({ left: step(), behavior: "smooth" }));
+    update();
+  } else {
+    document.getElementById("carousel").hidden = true;
+  }
+
   // full player with sound
   const player = document.getElementById("player");
   const pv = document.getElementById("player-video");
+  const pimg = document.getElementById("player-img");
+  function openImage(src) {
+    pv.hidden = true; pimg.hidden = false; pimg.src = src;
+    document.querySelector(".player-meta").hidden = true;
+    player.hidden = false; document.body.style.overflow = "hidden";
+  }
   function openPlayer(v) {
+    pv.hidden = false; pimg.hidden = true; document.querySelector(".player-meta").hidden = false;
     pv.src = v.file;
     pv.poster = v.poster;
     document.getElementById("player-title").textContent = v.title;
