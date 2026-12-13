@@ -89,6 +89,15 @@ main > section { max-width: var(--max); margin: 0 auto; padding: clamp(70px, 11v
 .results-foot b { color: var(--warm-white); font-weight: 400; }
 .results-foot a { color: var(--teal-bright); text-underline-offset: 3px; margin-left: 8px; }
 
+/* featured film */
+.feature { margin-bottom: 64px; }
+.feature video { width: 100%; aspect-ratio: 16/9; display: block; background: #000; border: 1px solid var(--border-mid); border-radius: 6px; }
+.feature figcaption { padding: 18px 4px 0; max-width: 760px; }
+.feature .row { display: flex; gap: 18px; align-items: baseline; flex-wrap: wrap; }
+.feature h3 { font-size: 32px; }
+.feature .cat { font: 500 10px var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--teal-bright); }
+.feature p { font-size: 15px; color: var(--text-muted); margin-top: 6px; }
+
 /* filters */
 .filters { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 36px; }
 .filters button {
