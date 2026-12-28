@@ -14,7 +14,10 @@
 <link rel="stylesheet" href="../../styles.css?v=9">
 <style>
 main>section{padding-block:clamp(44px,7vw,80px)}
-.intro h1{font-size:clamp(46px,8vw,96px);margin:18px 0 24px}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:clamp(36px,6vw,80px);align-items:center}
+.intro .phone video{background:#000}
+@media(max-width:860px){.intro{grid-template-columns:minmax(0,1fr)} .intro .phone{width:min(320px,100%);margin-inline:auto}}
+.intro h1{font-size:clamp(46px,7vw,84px);margin:18px 0 24px}
 .story{max-width:720px;font-size:clamp(17px,2vw,20px);color:var(--text-mid)}
 .facts{display:flex;flex-wrap:wrap;gap:10px 28px;list-style:none;margin-top:30px;font-size:15px;color:var(--text-mid)}
 .cast{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:36px 28px}
@@ -41,8 +44,9 @@ main>section{padding-block:clamp(44px,7vw,80px)}
 <div class="grain" aria-hidden="true"></div>
 <header class="top"><a class="mark" href="../../">Miguel Marin</a><nav><a href="../../" class="nav-cta">Portfolio</a></nav></header>
 <main>
-<section class="intro"><p class="lede">Brief del drama para VITAL, crema para piernas cansadas</p><h1>Mi mamá <em>no baila</em></h1><p class="story">Es el matrimonio de Laura y llega el baile. Ella le pide a su tía que baile con ella: “Mi mamá no baila. Siempre está cansada y adolorida”. Carmen, sentada cuidando los bolsos de todos como en cada fiesta, la oye. Y se para. No era que no quisiera: las piernas no le daban, y nunca lo dijo “para que estudiara tranquila”. Hoy le deja los bolsos a la tía y sale a bailar con su hija. La tía, adolorida, le grita: “¿Qué se echó?”. “Mire en mi bolso”.</p>
-<ul class="facts"><li>45 segundos</li><li>Vertical 9:16</li><li>18 tomas</li><li>Español de Bogotá, de usted</li></ul></section>
+<section class="intro"><div><p class="lede">Brief del drama para VITAL, crema para piernas cansadas</p><h1>Mi mamá <em>no baila</em></h1><p class="story">Es el matrimonio de Laura y llega el baile. Ella le pide a su tía que baile con ella: “Mi mamá no baila. Siempre está cansada y adolorida”. Carmen, sentada cuidando los bolsos de todos como en cada fiesta, la oye. Y se para. No era que no quisiera: las piernas no le daban, y nunca lo dijo “para que estudiara tranquila”. Hoy le deja los bolsos a la tía y sale a bailar con su hija. La tía, adolorida, le grita: “¿Qué se echó?”. “Mire en mi bolso”.</p>
+<ul class="facts"><li>45 segundos</li><li>Vertical 9:16</li><li>18 tomas</li><li>Español de Bogotá, de usted</li></ul></div>
+<div class="phone"><video controls playsinline preload="none" poster="poster.jpg" src="mi-mama-no-baila.mp4" aria-label="Video final: Mi mamá no baila"></video></div></section>
 <section><div class="section-head"><h2>Personajes</h2></div><div class="cast"><article><img src="hoja-carmen.jpg" alt="Hoja de personaje de Carmen: rostro, frente y espalda" loading="lazy"><h3>Carmen, 56</h3><p>La mamá. Toda la vida de pie en un almacén. En las fiestas cuida los bolsos.</p><dl><dt>Quiere</dt><dd>Que su hija sepa que nunca fue falta de amor.</dd><dt>Cree</dt><dd>Que su hija siempre supo por qué se quedaba en la silla.</dd><dt>Cómo actúa</dt><dd>Responde con calma y deja que el cuerpo lo demuestre.</dd></dl></article><article><img src="hoja-laura.jpg" alt="Hoja de personaje de Laura: rostro, frente y espalda" loading="lazy"><h3>Laura, 27</h3><p>La novia. Creció creyendo que su mamá no quería bailar con ella.</p><dl><dt>Quiere</dt><dd>Protegerse de oír otro “no”.</dd><dt>Cree</dt><dd>Que su mamá nunca quiso bailar con ella.</dd><dt>Cómo actúa</dt><dd>Lo dice como un chiste, para que no duela.</dd></dl></article><article><img src="hoja-rosa.jpg" alt="Hoja de personaje de Rosa: rostro, frente y espalda" loading="lazy"><h3>Rosa, 49</h3><p>La tía. La única que pregunta por la mamá.</p><dl><dt>Quiere</dt><dd>No meterse, pero enterarse de todo.</dd><dt>Cree</dt><dd>Que Carmen tiene un secreto.</dd><dt>Cómo actúa</dt><dd>A ella también le duelen los pies, así que pregunta en voz alta lo que todos piensan.</dd></dl></article></div></section>
 <section><div class="section-head"><h2>Lugar y producto</h2></div><div class="place">
 <figure><img src="lugar-salon.jpg" alt="Salón comunal con luces colgantes, mesas blancas y una silla vacía" loading="lazy"><figcaption>Un salón comunal sencillo en Bogotá, de noche. Bombillos cálidos sobre la pista y los bordes en sombra. La silla de Carmen queda en la esquina de la mesa.</figcaption></figure>
